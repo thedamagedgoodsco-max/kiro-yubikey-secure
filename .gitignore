@@ -1,0 +1,13 @@
+# Never commit secrets
+*.gpg
+*.asc
+*.key
+*.pem
+*.pass
+*.secret
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
